@@ -20,5 +20,5 @@
 
 ## Level/Map
 
-* **10001 - Bad Level format.** Unknown error on loading or handling Level file or Level assets
-* **10002 - Deploy Zones not defined in Level file.** Deploy Zones not defined in Objects layer in Level file, or `DeployZones` object layer is not defined.
+* `10001 - Bad Level format.` Unknown error on loading or handling Level file or Level assets
+* `10002 - Deploy Zones not defined in Level file.` Deploy Zones not defined in Objects layer in Level file, or `DeployZones` object layer is not defined.
